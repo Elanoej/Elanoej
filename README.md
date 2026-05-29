@@ -94,7 +94,7 @@ Sistema de gestão de transporte desenvolvido com foco em escalabilidade, arquit
 ## 📫 Contato
 
 - GitHub → github.com/Elanoej
-- LinkedIn → linkedin.com/in/SEU_LINKEDIN
+- LinkedIn → linkedin.com/in/elano-marcena-22738226b
 
 ---
 

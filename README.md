@@ -3,7 +3,7 @@
 # Elano
 
 <sub>
-Engenheiro de software com foco em backend — APIs REST, sistemas distribuídos, observabilidade e arquiteturas escaláveis.
+Desenvolvedor de software com foco em backend — APIs REST, sistemas distribuídos, observabilidade e arquiteturas escaláveis.
 </sub>
 
 <br/>

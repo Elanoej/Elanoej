@@ -13,6 +13,7 @@ Desenvolvedor de software com foco em backend — APIs REST, sistemas distribuí
   <img src="https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-%23009688.svg?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-%233178C6.svg?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Next.js-black.svg?style=flat-square&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=flat-square&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-%232496ED.svg?style=flat-square&logo=docker&logoColor=white" />
@@ -76,18 +77,6 @@ Sistema de gestão de transporte desenvolvido com foco em escalabilidade, arquit
 - Arquiteturas multi-database
 - Sistemas distribuídos
 - Observabilidade e tracing
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Elanoej&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elanoej&layout=compact&theme=transparent&hide_border=true&hide=html,css"/>
-
-</div>
 
 ---
 
